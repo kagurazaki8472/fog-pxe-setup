@@ -35,11 +35,11 @@ An interactive bash utility for **AlmaLinux (9/10) + FOG Project** servers that 
 
 1. Install **AlmaLinux 9 or 10** and **FOG Project** (`https://fogproject.org`).
 
-2. Copy `setup-fog-v3.sh` to your server and make it executable:
+2. Copy `setup-fog.sh` to your server and make it executable:
 
    ```bash
 
-   chmod +x ~/setup-fog-v3.sh
+   chmod +x ~/setup-fog.sh
 
    ```
 
@@ -49,7 +49,7 @@ An interactive bash utility for **AlmaLinux (9/10) + FOG Project** servers that 
 
    ```bash
 
-   sudo ~/setup-fog-v3.sh
+   sudo ~/setup-fog.sh
 
    ```
 
@@ -69,13 +69,13 @@ An interactive bash utility for **AlmaLinux (9/10) + FOG Project** servers that 
 
 | :--- | :--- |
 
-| `sudo ./setup-fog-v3.sh` | Launch the interactive ISO scanner & OS management menu |
+| `sudo ./setup-fog.sh` | Launch the interactive ISO scanner & OS management menu |
 
-| `sudo ./setup-fog-v3.sh /path/to/isos` | Scan a specific directory for `.iso` files |
+| `sudo ./setup-fog.sh /path/to/isos` | Scan a specific directory for `.iso` files |
 
-| `sudo ./setup-fog-v3.sh status` | Show hosted files, disk usage, and Samba service status |
+| `sudo ./setup-fog.sh status` | Show hosted files, disk usage, and Samba service status |
 
-| `sudo ./setup-fog-v3.sh clean` | Jump directly to the interactive cleanup menu |
+| `sudo ./setup-fog.sh clean` | Jump directly to the interactive cleanup menu |
 
 
 
